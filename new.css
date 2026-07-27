@@ -1,0 +1,8 @@
+table{
+    width: 500px;
+    height: 400px;
+    text-align: center;
+    background-color: burlywood;
+    margin: 50px auto;
+}
+td{width: 100px;}
